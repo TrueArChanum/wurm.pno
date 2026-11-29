@@ -2,6 +2,8 @@
 
 **Hyper_Wurm packaged as a Penetrizzel Native Object (.pno).**
 
+A native arcade game. No heavyweight engine. No operating-system dependencies at runtime beyond its host platform.
+
 ---
 
 //TODO VIDEO
