@@ -81,7 +81,7 @@ Penetrizzel is a work in progress.
 
 ### License files
 
-- [LICENCE.txt](./blob/main/games/LICENSE.txt)
+- [LICENCE.txt](./games/LICENSE.txt)
 
 All original components remain subject to their respective licenses.
 
