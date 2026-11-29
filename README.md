@@ -6,7 +6,7 @@ A native arcade game. No heavyweight engine. No operating-system dependencies at
 
 ---
 
-//TODO VIDEO
+https://github.com/user-attachments/assets/fe1e43a7-00c2-40ec-af34-c9c210f26887
 
 ---
 
