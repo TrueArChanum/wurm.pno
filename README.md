@@ -31,9 +31,7 @@ Penetrizzel is designed to boot directly from a USB stick, without requiring an 
 
 ### wurm.pno features
 
-<p align="center">
-  <img src="Hyperwurm_Menu" width="100%" alt="Hyper_Wurm">
-</p>
+<img width="384" height="216" alt="Hyperwurm_Menu" src="https://github.com/user-attachments/assets/c62e5883-d362-4d15-a6db-ee61a204fd57" />
 
 - not a snake, but a wurm.
 - V12 powered
