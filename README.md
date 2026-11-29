@@ -1,6 +1,6 @@
 # 🪱 wurm.pno
 
-**Hyper_Wurm packaged as a Penetrizzel Native Object (.pno).**
+**Hyper_Wurm** was once the "core" of the whole TOY OS; now it is packaged as a Penetrizzel Native Object (.pno).
 
 A native arcade game. No heavyweight engine. No operating-system dependencies at runtime beyond its host platform.
 
