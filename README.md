@@ -1,4 +1,4 @@
-# 🤡 wurm.pno
+# 🪱 wurm.pno
 
 **Hyper_Wurm packaged as a Penetrizzel Native Object (.pno).**
 
