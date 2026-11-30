@@ -10,7 +10,8 @@ https://github.com/user-attachments/assets/fe1e43a7-00c2-40ec-af34-c9c210f26887
 
 ---
 
-## 💾 About Penetrizzel
+<details>
+<summary>  💾 About Penetrizzel </summary>
 
 wurm.pno is part of **Penetrizzel**, a self-contained retro-style gaming platform inspired by the MS-DOS floppy disk era.
 
@@ -28,6 +29,8 @@ Penetrizzel is designed to boot directly from a USB stick, without requiring an 
 - **USB:** xHCI, USB Mouse, Keyboard and Mass Storage
 - **Storage:** Flat-Address Storage (FAS)
 - **Applications:** PNO (Penetrizzel Native Object)
+
+</details>
 
 ### wurm.pno features
 
@@ -72,7 +75,8 @@ chess.pno  clown.pno  wurm.pno
 
 ---
 
-## ⚠️ Limitations
+<details>
+<summary>  ⚠️ Limitations </summary>
 
 Penetrizzel is a work in progress.
 
@@ -80,6 +84,8 @@ Penetrizzel is a work in progress.
 - HDA audio support is limited to selected hardware.
 - PNO is still evolving; application loading and execution have some hardcoded limitations.
 - No multitasking or multithreading.
+
+</details>
 
 ---
 
