@@ -79,4 +79,6 @@ bool wurm_platform_audio_pcm_start(PNO_AudioPCMFillFn callback, void *user_data)
 void wurm_platform_audio_pcm_stop(void);
 void wurm_platform_audio_set_frequency(uint32_t frequency);
 
+bool wurm_platform_request_exit(void);
+
 #endif

@@ -200,9 +200,16 @@ static void PNO_ABI_CALL wurm_pno_handle_event(void *program_state, const PNO_Ev
 {
     WurmPNOState *state = (WurmPNOState *)program_state;
 
-    if (state == NULL || !state->initialized || event == NULL)   return;
+    if (state == NULL || !state->initialized || event == NULL)
+        return;
 
     wurm_platform_handle_event(event);
+
+    if (event->type == PNO_EVENT_KEY_DOWN && event->code == PNO_KEY_ESCAPE)
+    {
+        (void)wurm_platform_request_exit();
+        return;
+    }
 
     if (event->type == PNO_EVENT_KEY_DOWN)
         wurm_handle_event(event->code, event->modifiers);

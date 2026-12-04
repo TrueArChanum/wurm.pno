@@ -3145,8 +3145,6 @@ static void wurm_begin_game_over(void)
     wurm->state = WURM_HALL_OF_FAME;
 }
 
-
-// static void wurm_start_new_game(void)
 static void wurm_start_new_game(uint32_t seed)
 {
     wurm->score = 0;
@@ -3309,7 +3307,7 @@ void wurm_handle_event(uint32_t key, uint32_t modifiers)
             return;
         }
 
-        if (key == PNO_KEY_ESCAPE)
+        if (key == PNO_KEY_ESCAPE)  // NOTE: this is intercepted by "wurm_pno_handle_event()" in wurm_pno.c
         {
             wurm->state = WURM_INTRO;
             return;

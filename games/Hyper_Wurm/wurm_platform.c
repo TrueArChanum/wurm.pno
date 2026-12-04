@@ -291,3 +291,12 @@ void wurm_platform_audio_set_frequency(uint32_t frequency)
         platform.services->audio_tone_set_frequency(platform.services->context, frequency);
 }
 
+bool wurm_platform_request_exit(void)
+{
+    const KernelServices *services = platform.services;
+
+    if (services == NULL || services->request_exit == NULL)
+        return false;
+
+    return services->request_exit(services->context) == 0;
+}
